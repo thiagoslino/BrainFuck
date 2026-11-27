@@ -1,5 +1,5 @@
 # BrainFuck
-BrainFuck interpreter for [Cuis Smalltalk](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev) .
+[BrainFuck](https://en.wikipedia.org/wiki/Brainfuck) interpreter for [Cuis Smalltalk](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev) .
 
 Ported from: http://www.squeaksource.com/BrainFuck.html, author: Bernat Romagosa.
 
